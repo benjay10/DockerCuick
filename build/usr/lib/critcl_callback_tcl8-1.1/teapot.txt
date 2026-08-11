@@ -1,0 +1,22 @@
+Package critcl::callback 1.1
+Meta platform linux-unknown-x86_64
+Meta build::date 2025-03-31
+Meta generated::by {critcl 3.3.1} ben
+Meta generated::date critcl
+Meta build::require critcl::cutil
+Meta license Under a BSD license.
+Meta author {Andreas Kupries}
+Meta summary Critcl utility package providing functions and structures
+Meta summary to manage callbacks into Tcl, from C
+Meta description Part of Critcl
+Meta subject critcl callbacks {management of callbacks}
+Meta subject {Tcl callbacks from C}
+Meta entrytclcommand {eval [list ::apply {dir {
+    source [file join $dir critcl-rt.tcl]
+    set path [file join $dir [::critcl::runtime::MapPlatform]]
+    set ext [info sharedlibextension]
+    set lib [file join $path "callback$ext"]
+    load $lib Callback
+    package provide critcl::callback 1.1
+}} $dir]}
+Meta included critcl-rt.tcl linux-x86_64/callback.so

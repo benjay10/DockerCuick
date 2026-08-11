@@ -1,0 +1,14 @@
+Package critcl_md5c 0.12
+Meta platform linux-unknown-x86_64
+Meta build::date 2025-03-31
+Meta generated::by {critcl 3.3.1} ben
+Meta generated::date critcl
+Meta entrytclcommand {eval [list ::apply {dir {
+    source [file join $dir critcl-rt.tcl]
+    set path [file join $dir [::critcl::runtime::MapPlatform]]
+    set ext [info sharedlibextension]
+    set lib [file join $path "md5c$ext"]
+    load $lib Md5c
+    package provide critcl_md5c 0.12
+}} $dir]}
+Meta included critcl-rt.tcl linux-x86_64/md5c.so
