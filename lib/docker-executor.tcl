@@ -48,7 +48,7 @@ namespace eval dockerexecutor {
       set defaults [concat $defaults [dict get $SUB_COMMAND_DEFAULT_OPTIONS $subcommand]]
     }
 
-    if {$subcommand eq "logs" && [llength services] eq 1} {
+    if {$subcommand eq "logs" && [llength $services] eq 1} {
       set defaults [concat $defaults "--no-log-prefix"]
     }
 
